@@ -4,6 +4,7 @@
     "poetry": "詩詞",
     "novel": "小説",
     "essays": "随笔",
+    "reviews": "书影音评",
     "about": "關於"
   },
   "home": {
@@ -58,6 +59,9 @@
     "empty": "还没有随笔。",
     "add": "写一篇",
     "readAll": "读全文 →"
+  },
+  "reviews": {
+    "title": "书影音评"
   },
   "about": {
     "kicker": "about",
