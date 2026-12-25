@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "r-1798190455238",
+    "title": "银河铁道之夜",
+    "kind": "book",
+    "creator": "(日)宫泽贤治",
+    "date": "2026-12-25",
+    "paragraphs": [
+      "西亚哇塞究竟是什么"
+    ],
+    "hidden": false,
+    "douban": "https://book.douban.com/subject/38642712/",
+    "cover": "https://img3.doubanio.com/view/subject/l/public/s35659520.jpg"
+  }
+]
